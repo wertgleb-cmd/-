@@ -1,0 +1,6 @@
+{
+  "name": "Пантон Студия",
+  "description": "Профессиональный инструмент для дизайнеров: подбор RGB, HEX и CMYK цветов по стандарту Pantone, обратный поиск по ΔE и палитры.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
